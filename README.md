@@ -1,16 +1,47 @@
-## Hi there 👋
+## Hi, I'm Aroona Bibi👋
 
-<!--
-**aroona12/aroona12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BS Information Technology | 📱 Flutter Developer  
 
-Here are some ideas to get you started:
+I am an IT undergraduate passionate about **mobile application development using Flutter**.  
+Currently focusing on strengthening my fundamentals, writing clean & maintainable code, and building scalable UI-based applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔧 Technical Skills
+- Flutter 
+- Dart,java  
+- Git & GitHub  
+- Firebase , mysql
+- Problem Solving & Logical Thinking  
+
+---
+
+### 🌱 Currently Learning
+- Flutter advanced concepts 🏗️  
+- State management basics 🔄  
+- Firebase integration ☁️  
+- Final Year Project (Flutter-based, in progress) 🎯  
+
+---
+
+### 🎯 Goals
+- Build strong and meaningful Flutter projects  
+- Improve code structure & best practices  
+- Prepare for internships & junior Flutter roles  
+
+---
+
+### 📊 GitHub Stats
+
+![Aroona's GitHub stats](https://github-readme-stats.vercel.app/api?username=aroona12&show_icons=true&theme=radical)  
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=aroona12&layout=compact&theme=radical)
+
+---
+
+### 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/aroona-bibi-550a02251
+- Email: bibiaroona1106@gmail.com
+
+---
+
+✨ *“Learning every day, building step by step, improving continuously.”*  
